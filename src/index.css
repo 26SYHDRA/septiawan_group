@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #070b14;
+    color: #f8fafc;
+  }
+
+  body {
+    background-color: #070b14;
+    color: #f8fafc;
+    overflow-x: hidden;
+  }
+}
+
+.bg-dot-grid {
+  background-color: #070b14;
+  background-image: radial-gradient(rgba(245, 158, 11, 0.12) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Diagonal split hero image panel (ala edco.id) */
+@media (min-width: 1024px) {
+  .hero-diagonal-clip {
+    clip-path: polygon(16% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s ease-out;
+}
